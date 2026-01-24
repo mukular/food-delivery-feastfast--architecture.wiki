@@ -2,6 +2,18 @@
 
 This document explains the complete lifecycle of an order in the Food Delivery Platform — from cart checkout to final delivery or cancellation.
 
+> Note:
+> The system uses three independent but coordinated lifecycles:
+>
+> - `Order.status` represents the overall order state
+>   (`created → confirmed → completed / cancelled`)
+> - `ShopOrder.status` represents restaurant-specific preparation and delivery
+> - `DeliveryAssignment.status` represents delivery partner assignment and fulfillment
+>
+> Each lifecycle progresses independently but triggers transitions in the others
+> based on deterministic rules.
+
+
 It covers:
 
 - State transitions
