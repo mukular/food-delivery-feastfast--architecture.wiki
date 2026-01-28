@@ -327,7 +327,6 @@ Features:
 - All timestamps stored in UTC
 - Server handles UTC
 - Frontend formats to local timezone
-- Aggregations use server timezone
 - Shop opening hours handled with server-side normalization
 
 This prevents:
