@@ -223,11 +223,9 @@ Socket.IO is used for:
 Events:
 
 - confirmed
-- preparing
 - ready
 - out_for_delivery
 - delivered
-- cancelled
 
 Used for:
 
@@ -246,9 +244,7 @@ Customer sees live movement.
 
 Room-based architecture:
 
-- room: order:{orderId}
-- room: user:{userId}
-- room: shop:{shopId}
+- room: customer:{userId}
 
 ---
 
@@ -258,7 +254,9 @@ Room-based architecture:
 ```
 Client  
   ↓  
-Create Order (pending)  
+Create Order (pending)
+  ↓  
+Update Coupon Usage    
   ↓  
 Razorpay Order Created  
   ↓  
@@ -269,8 +267,7 @@ Razorpay Webhook
 Verify Signature  
   ↓  
 Mark Order Paid  
-  ↓  
-Update Coupon Usage  
+
 ```
 ### Design Decisions
 
