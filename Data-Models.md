@@ -34,14 +34,14 @@ Represents all authenticated users in the system, including:
 ```
 User {
   _id: ObjectId  
-  name: String  
+  fullName: String  
   email: String (unique)  
   phone: String  
   password: String (hashed)  
   role: "customer" | "seller" | "delivery" | "admin"  
 
   wallet: Number  
-  isBlocked: Boolean  
+  isDeleted: Boolean  
 
   createdAt: Date  
   updatedAt: Date  
@@ -87,10 +87,10 @@ Shop {
 
   serviceRadiusMeters: Number  
 
-  openingHours: {
+  openingHours: [{
     open: String   // "09:00"
     close: String  // "23:00"
-  }
+  }]
 
   rating: {
     average: Number
@@ -166,7 +166,7 @@ Order {
   _id: ObjectId  
   user: ObjectId (User)  
 
-  status: "created" | "completed" | "cancelled"  
+  status: "created" | "confirmed" | "completed" | "cancelled"  
 
   paymentMethod: "wallet" | "cod" | "online"  
   paymentStatus: "pending" | "paid" | "refunded"  
@@ -213,7 +213,7 @@ ShopOrder {
   shop: ObjectId (Shop)  
   owner: ObjectId (User)  
 
-  status: "pending" | "confirmed" | "preparing" |
+  status: "pending" | "preparing" |
           "ready" | "out_for_delivery" |
           "delivered" | "cancelled"  
 
