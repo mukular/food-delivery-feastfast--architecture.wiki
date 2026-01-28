@@ -55,7 +55,7 @@ Component | Responsibility
 Frontend (React / Next.js) | UI, state management, SSR/CSR (future)
 Express API | Business logic, auth, order processing
 MongoDB | Primary transactional data store
-Redis | Caching, session store, rate limits
+Redis | Caching, session store,
 Socket.IO | Real-time events & live tracking
 Razorpay | Online payments + webhooks
 
