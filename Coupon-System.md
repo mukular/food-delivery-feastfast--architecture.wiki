@@ -253,7 +253,7 @@ if (excludedItemFound) {
 Coupons use UTC timestamps:
 
 ```
-startDate <= now <= endDate
+startDate <= now < endDate
 ```
 
 Important: `endDate` is treated as end-of-day using normalization when needed.
