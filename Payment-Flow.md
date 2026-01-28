@@ -197,7 +197,6 @@ Coupons are consumed at **order creation**, not webhook.
 - If payment fails → coupon still consumed
 
 This is an acceptable real-world compromise  
-(Big platforms do the same)
 
 ---
 
