@@ -125,8 +125,7 @@ Redis is used for:
 
 - Restaurant listing results  
 - Menu pages  
-- Session storage  
-- Socket presence tracking  
+- Session storage   
 
 ### Cache Key Design
 
