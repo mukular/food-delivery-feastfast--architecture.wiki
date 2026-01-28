@@ -172,11 +172,11 @@ Worst-case staleness: 2 minutes (acceptable)
 
 ### Average Cache Size
 
-- ~8–12 KB per key
+- ~2–5 KB per key
 
 ### Example Calculation
 ```
-10,000 active keys × 10 KB ≈ 100 MB RAM
+10,000 active keys × 5 KB ≈ 50 MB RAM
 ```
 This is well within Redis Cloud / Managed Redis limits.
 
